@@ -48,8 +48,19 @@ const MONTH_BUDGETS = {
       wlp1:      { label: 'WLP-1',     budget: 17_500, match: ['wlp1'] },
     },
   },
+  // December total confirmed as $35,000 (Lauren Enslin, Slack 2026-12-17).
+  // No per-category breakdown given again — same placeholder ~20/30/50
+  // split as November, swap for the real numbers once Michael gives them.
+  December: {
+    total: 35_000,
+    cats: {
+      hair:      { label: 'Hair',      budget: 7_000,  match: ['hair'] },
+      berberine: { label: 'Berberine', budget: 10_500, match: ['berberine'] },
+      wlp1:      { label: 'WLP-1',     budget: 17_500, match: ['wlp1'] },
+    },
+  },
 };
-let currentMonth = 'November';   // defaults to the current real-world month
+let currentMonth = 'December';   // defaults to the current real-world month
 
 const CATS = {
   hair:           'Hair',
